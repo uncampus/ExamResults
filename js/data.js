@@ -2927,7 +2927,7 @@ window.RESULTS_DATA = {
           52,
           80
         ],
-        "final": "AB",
+        "final": 72,
         "average": 70.31,
         "attendance": 73.53
       },
