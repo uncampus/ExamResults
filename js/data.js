@@ -6545,7 +6545,7 @@ window.RESULTS_DATA = {
       {
         "name": "N F Nifla",
         "fullName": "Fathima Nifla Nasurdeen",
-        "nic": "2005565034483",
+        "nic": "200556503483",
         "registrationNumber": "STU20260642",
         "marks": [
           71,
