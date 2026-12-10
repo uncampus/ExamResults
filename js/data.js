@@ -5530,12 +5530,12 @@ window.RESULTS_DATA = {
         "name": "Mr.R Uthes",
         "fullName": "Mr.Ravichandran Uthes",
         "nic": "200609300967",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           93,
           100,
-          "N/A",
-          "N/A",
+          94,
+          98,
           "N/A",
           "N/A",
           "N/A",
@@ -5546,19 +5546,19 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 96.5,
-        "attendance": "N/A"
+        "average": 96.25,
+        "attendance": 0
       },
       {
         "name": "Mr.I Sheshan",
         "fullName": "Mr.Ithayaranjith Jacinth Nigal Sheshan",
         "nic": "200133203823",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           91,
           96,
-          "N/A",
-          "N/A",
+          79,
+          93,
           "N/A",
           "N/A",
           "N/A",
@@ -5569,19 +5569,19 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 93.5,
-        "attendance": "N/A"
+        "average": 89.75,
+        "attendance": 0
       },
       {
         "name": "Mr.M N A Rashad",
         "fullName": "Mr.Niyas Ahamed Rashad",
         "nic": "200408011608",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           88,
           68,
-          "N/A",
-          "N/A",
+          60,
+          65,
           "N/A",
           "N/A",
           "N/A",
@@ -5592,39 +5592,18 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 78,
-        "attendance": "N/A"
+        "average": 70.25,
+        "attendance": 0
       },
       {
         "name": "Mr.J Kavinsan",
         "fullName": "Mr.Jepalan Kavinsan",
         "nic": "200912304489",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           88,
           84,
-          "N/A",
-          "N/A",
-          "N/A",
-          "N/A",
-          "N/A",
-          "N/A",
-          "N/A",
-          "N/A",
-          "N/A",
-          "N/A"
-        ],
-        "final": "N/A",
-        "average": 86,
-        "attendance": "N/A"
-      },
-      {
-        "name": "Miss.T Pranavi",
-        "fullName": "Miss.Theivendhirarasa Pranavi",
-        "nic": "200768203699",
-        "registrationNumber": "-",
-        "marks": [
-          87,
+          81,
           80,
           "N/A",
           "N/A",
@@ -5633,24 +5612,45 @@ window.RESULTS_DATA = {
           "N/A",
           "N/A",
           "N/A",
+          "N/A"
+        ],
+        "final": "N/A",
+        "average": 83.25,
+        "attendance": 0
+      },
+      {
+        "name": "Miss.T Pranavi",
+        "fullName": "Miss.Theivendhirarasa Pranavi",
+        "nic": "200768203699",
+        "registrationNumber": "",
+        "marks": [
+          87,
+          80,
+          77,
+          85,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
           "N/A",
           "N/A",
           "N/A"
         ],
         "final": "N/A",
-        "average": 83.5,
-        "attendance": "N/A"
+        "average": 82.25,
+        "attendance": 0
       },
       {
         "name": "Miss.R Saranya",
         "fullName": "Miss.Ravi Saranya",
         "nic": "200458210392",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           86,
           92,
-          "N/A",
-          "N/A",
+          93,
+          95,
           "N/A",
           "N/A",
           "N/A",
@@ -5661,19 +5661,19 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 89,
-        "attendance": "N/A"
+        "average": 91.5,
+        "attendance": 0
       },
       {
         "name": "Mr.M Pathurshan",
         "fullName": "Mr.Mokanraj Pathurshan",
         "nic": "200635102392",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           86,
           94,
-          "N/A",
-          "N/A",
+          69,
+          75,
           "N/A",
           "N/A",
           "N/A",
@@ -5684,19 +5684,19 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 90,
-        "attendance": "N/A"
+        "average": 81,
+        "attendance": 0
       },
       {
         "name": "Miss.Rukshika",
         "fullName": "Miss.Rukshika Carmalin Theophilus",
         "nic": "200569801654",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           84,
           "AB",
-          "N/A",
-          "N/A",
+          "AB",
+          "AB",
           "N/A",
           "N/A",
           "N/A",
@@ -5707,19 +5707,19 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 84,
-        "attendance": "N/A"
+        "average": 21,
+        "attendance": 0
       },
       {
         "name": "Miss.R Ramya",
         "fullName": "Miss.Ramya Rajanikanth",
         "nic": "200768903778",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           79,
           90,
-          "N/A",
-          "N/A",
+          91,
+          75,
           "N/A",
           "N/A",
           "N/A",
@@ -5730,19 +5730,19 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 84.5,
-        "attendance": "N/A"
+        "average": 83.75,
+        "attendance": 0
       },
       {
         "name": "Miss.A Danuska",
         "fullName": "Miss.Anpalakan Danuska",
         "nic": "200885502984",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           76,
           66,
-          "N/A",
-          "N/A",
+          78,
+          75,
           "N/A",
           "N/A",
           "N/A",
@@ -5753,19 +5753,19 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 71,
-        "attendance": "N/A"
+        "average": 73.75,
+        "attendance": 0
       },
       {
         "name": "Mr.M J M Nawfee",
         "fullName": "Mr.Muhammed Jiffry Muhammed Nawfee",
         "nic": "200835804047",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           65,
           52,
-          "N/A",
-          "N/A",
+          41,
+          65,
           "N/A",
           "N/A",
           "N/A",
@@ -5776,19 +5776,19 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 58.5,
-        "attendance": "N/A"
+        "average": 55.75,
+        "attendance": 0
       },
       {
         "name": "Mr.V Sangeeth",
         "fullName": "Mr.Veerakuddy Sangeeth",
         "nic": "200612300250",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           58,
           88,
-          "N/A",
-          "N/A",
+          65,
+          65,
           "N/A",
           "N/A",
           "N/A",
@@ -5799,17 +5799,17 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 73,
-        "attendance": "N/A"
+        "average": 69,
+        "attendance": 0
       },
       {
         "name": "Mr.J Logakshayan",
         "fullName": "",
         "nic": "",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           48,
-          "AB",
+          "N/A",
           "N/A",
           "N/A",
           "N/A",
@@ -5822,19 +5822,19 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 48,
-        "attendance": "N/A"
+        "average": 12,
+        "attendance": 0
       },
       {
         "name": "Mr.V Thanusek",
         "fullName": "Mr.Vijetharan Croos Thanusek",
         "nic": "200710700331",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           43,
           86,
-          "N/A",
-          "N/A",
+          55,
+          65,
           "N/A",
           "N/A",
           "N/A",
@@ -5845,17 +5845,40 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 64.5,
-        "attendance": "N/A"
+        "average": 62.25,
+        "attendance": 0
       },
       {
         "name": "Miss.A Thebora",
         "fullName": "Miss.Antony Regnold Thebora",
         "nic": "200750701987",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           26,
           88,
+          72,
+          75,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "final": "N/A",
+        "average": 65.25,
+        "attendance": 0
+      },
+      {
+        "name": "Mr.Farwees",
+        "fullName": "",
+        "nic": "",
+        "registrationNumber": "",
+        "marks": [
+          "N/A",
+          "N/A",
           "N/A",
           "N/A",
           "N/A",
@@ -5868,8 +5891,8 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 57,
-        "attendance": "N/A"
+        "average": 0,
+        "attendance": 0
       }
     ]
   },
