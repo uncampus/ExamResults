@@ -4100,10 +4100,10 @@ window.RESULTS_DATA = {
           50,
           51,
           45,
-          31,
+          40,
           85
         ],
-        "final": 32,
+        "final": 40,
         "average": 51.92,
         "attendance": 78.26
       },
@@ -4530,7 +4530,7 @@ window.RESULTS_DATA = {
           64,
           70
         ],
-        "final": "AB",
+        "final": 56,
         "average": 68.89,
         "attendance": 76.74
       },
@@ -4870,8 +4870,8 @@ window.RESULTS_DATA = {
     ],
     "students": [
       {
-        "name": "Kaveesha Hirushan",
-        "fullName": "Ediriweera Jayasuriya Aarukattu Patabadige Kaveesha Hirushan",
+        "name": "Mr.Kaveesha Hirushan",
+        "fullName": "Mr.Ediriweera Jayasuriya Aarukattu Patabadige Kaveesha Hirushan",
         "nic": "200620501200",
         "registrationNumber": "TRI02/DIP/IT/2026/P/98",
         "marks": [
@@ -4884,19 +4884,19 @@ window.RESULTS_DATA = {
           100,
           95,
           86,
-          "N/A",
-          "N/A",
+          90,
+          86,
           85
         ],
-        "final": "N/A",
-        "average": 94.40,
+        "final": 77,
+        "average": 92.08,
         "attendance": 0
       },
       {
-        "name": "S Maurie",
-        "fullName": "Maurie Shantharupan",
+        "name": "Miss.S Maurie",
+        "fullName": "Miss.Maurie Shantharupan",
         "nic": "200577401029",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           98,
           98,
@@ -4907,17 +4907,17 @@ window.RESULTS_DATA = {
           100,
           95,
           94,
-          "N/A",
-          "N/A",
+          85,
+          92,
           85
         ],
-        "final": "N/A",
-        "average": 96.10,
+        "final": 88,
+        "average": 94.31,
         "attendance": 0
       },
       {
-        "name": "S Kavinaya",
-        "fullName": "Sivanesan Kavinaya",
+        "name": "Miss.S Kavinaya",
+        "fullName": "Miss.Sivanesan Kavinaya",
         "nic": "200474000100",
         "registrationNumber": "TRI02/DIP/IT/2026/P/109",
         "marks": [
@@ -4930,19 +4930,19 @@ window.RESULTS_DATA = {
           70,
           55,
           64,
-          "N/A",
-          "N/A",
+          60,
+          "AB",
           65
         ],
-        "final": "N/A",
-        "average": 68.70,
+        "final": 48,
+        "average": 66.25,
         "attendance": 0
       },
       {
-        "name": "Haneef",
+        "name": "Mr.Haneef",
         "fullName": "",
         "nic": "",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           73,
           64,
@@ -4950,22 +4950,22 @@ window.RESULTS_DATA = {
           85,
           42,
           40,
-          "AB",
+          40,
           50,
           78,
-          "N/A",
-          "N/A",
+          50,
+          69,
           50
         ],
-        "final": "N/A",
-        "average": 63.11,
+        "final": 51,
+        "average": 59.85,
         "attendance": 0
       },
       {
-        "name": "S Thusmanthan",
-        "fullName": "Santhivavikrama Thusmanthan",
+        "name": "Mr.S Thusmanthan",
+        "fullName": "Mr.Santhivavikrama Thusmanthan",
         "nic": "200415202211",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           "AB",
           68,
@@ -4976,17 +4976,17 @@ window.RESULTS_DATA = {
           60,
           50,
           70,
-          "N/A",
-          "N/A",
+          "AB",
+          53,
           "AB"
         ],
-        "final": "N/A",
-        "average": 62.14,
+        "final": 8,
+        "average": 55.11,
         "attendance": 0
       },
       {
-        "name": "C Akshay",
-        "fullName": "Chandramohan Akshay",
+        "name": "Mr.C Akshay",
+        "fullName": "Mr.Chandramohan Akshay",
         "nic": "200636301308",
         "registrationNumber": "TRI02/DIP/IT/2026/P/97",
         "marks": [
@@ -4999,17 +4999,17 @@ window.RESULTS_DATA = {
           70,
           70,
           65,
-          "N/A",
-          "N/A",
+          50,
+          63,
           60
         ],
-        "final": "N/A",
-        "average": 65.70,
+        "final": 19,
+        "average": 60.69,
         "attendance": 0
       },
       {
-        "name": "M Thanushkanth",
-        "fullName": "Manikkarasa Thanushkanth",
+        "name": "Mr.M Thanushkanth",
+        "fullName": "Mr.Manikkarasa Thanushkanth",
         "nic": "200619802820",
         "registrationNumber": "TRI02/DIP/IT/2026/P/91",
         "marks": [
@@ -5022,17 +5022,17 @@ window.RESULTS_DATA = {
           65,
           70,
           69,
-          "N/A",
-          "N/A",
+          55,
+          "AB",
           "AB"
         ],
-        "final": "N/A",
-        "average": 60.22,
+        "final": 10,
+        "average": 55.18,
         "attendance": 0
       },
       {
-        "name": "P Sanojan",
-        "fullName": "Prabakaran Sanojan",
+        "name": "Mr.P Sanojan",
+        "fullName": "Mr.Prabakaran Sanojan",
         "nic": "200603400094",
         "registrationNumber": "TRI02/DIP/IT/2026/P/105",
         "marks": [
@@ -5045,17 +5045,17 @@ window.RESULTS_DATA = {
           75,
           80,
           68,
-          "N/A",
-          "N/A",
+          65,
+          64,
           80
         ],
-        "final": "N/A",
-        "average": 73.90,
+        "final": 44,
+        "average": 70.15,
         "attendance": 0
       },
       {
-        "name": "T Brainey",
-        "fullName": "Thamilvanan Brainey",
+        "name": "Miss.T Brainey",
+        "fullName": "Miss.Thamilvanan Brainey",
         "nic": "200663804069",
         "registrationNumber": "TRI02/DIP/IT/2026/P/90",
         "marks": [
@@ -5068,19 +5068,19 @@ window.RESULTS_DATA = {
           75,
           75,
           72,
-          "N/A",
-          "N/A",
+          60,
+          "AB",
           75
         ],
-        "final": "N/A",
-        "average": 71.44,
+        "final": 53,
+        "average": 68.73,
         "attendance": 0
       },
       {
-        "name": "A Prajan",
-        "fullName": "Ajithkumar Prajan",
+        "name": "Mr.A Prajan",
+        "fullName": "Mr.Ajithkumar Prajan",
         "nic": "200905002102",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           59,
           90,
@@ -5091,17 +5091,17 @@ window.RESULTS_DATA = {
           50,
           60,
           48,
-          "N/A",
-          "N/A",
+          40,
+          "AB",
           "AB"
         ],
-        "final": "N/A",
-        "average": 66.5,
+        "final": 12,
+        "average": 55.9,
         "attendance": 0
       },
       {
-        "name": "A Sanusiya",
-        "fullName": "Sanusiya Amuthasri",
+        "name": "Miss.A Sanusiya",
+        "fullName": "Miss.Sanusiya Amuthasri",
         "nic": "200569402462",
         "registrationNumber": "TRI02/DIP/IT/2026/P/101",
         "marks": [
@@ -5114,17 +5114,17 @@ window.RESULTS_DATA = {
           75,
           75,
           78,
-          "N/A",
-          "N/A",
+          55,
+          77,
           80
         ],
-        "final": "N/A",
-        "average": 74.20,
+        "final": 59,
+        "average": 71.77,
         "attendance": 0
       },
       {
-        "name": "T Anoja",
-        "fullName": "Tharmakulasingam Anoja",
+        "name": "Miss.T Anoja",
+        "fullName": "Miss.Tharmakulasingam Anoja",
         "nic": "200061803447",
         "registrationNumber": "TRI02/DIP/IT/2026/P/106",
         "marks": [
@@ -5137,17 +5137,17 @@ window.RESULTS_DATA = {
           50,
           55,
           50,
-          "N/A",
-          "N/A",
+          50,
+          "AB",
           "AB"
         ],
-        "final": "N/A",
-        "average": 50.78,
+        "final": 11,
+        "average": 47.09,
         "attendance": 0
       },
       {
-        "name": "K M Sahran",
-        "fullName": "Kaleem Mohamed Sahran",
+        "name": "Mr.K M Sahran",
+        "fullName": "Mr.Kaleem Mohamed Sahran",
         "nic": "200536600490",
         "registrationNumber": "TRI02/DIP/IT/2026/P/108",
         "marks": [
@@ -5160,17 +5160,17 @@ window.RESULTS_DATA = {
           70,
           75,
           60,
-          "N/A",
-          "N/A",
+          50,
+          64,
           70
         ],
-        "final": "N/A",
-        "average": 69.88,
+        "final": "AB",
+        "average": 67.3,
         "attendance": 0
       },
       {
-        "name": "R Vishva",
-        "fullName": "Ravinathan Vishva",
+        "name": "Mr.R Vishva",
+        "fullName": "Mr.Ravinathan Vishva",
         "nic": "200617204210",
         "registrationNumber": "TRI02/DIP/IT/2026/P/94",
         "marks": [
@@ -5183,19 +5183,19 @@ window.RESULTS_DATA = {
           65,
           "AB",
           "AB",
-          "N/A",
-          "N/A",
+          50,
+          "AB",
           70
         ],
-        "final": "N/A",
-        "average": 61.00,
+        "final": 10,
+        "average": 53.25,
         "attendance": 0
       },
       {
-        "name": "S Kithusha",
-        "fullName": "Srikugan Kithusha",
+        "name": "Miss.S Kithusha",
+        "fullName": "Miss.Srikugan Kithusha",
         "nic": "201051700594",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           40,
           "AB",
@@ -5206,17 +5206,17 @@ window.RESULTS_DATA = {
           65,
           70,
           28,
-          "N/A",
-          "N/A",
+          50,
+          "AB",
           70
         ],
-        "final": "N/A",
-        "average": 56.88,
+        "final": 9,
+        "average": 51.4,
         "attendance": 0
       },
       {
-        "name": "V Sathusan",
-        "fullName": "Vijayamohan Sathusan",
+        "name": "Mr.V Sathusan",
+        "fullName": "Mr.Vijayamohan Sathusan",
         "nic": "200705100389",
         "registrationNumber": "TRI02/DIP/IT/2026/P/107",
         "marks": [
@@ -5226,68 +5226,22 @@ window.RESULTS_DATA = {
           73,
           "AB",
           60,
-          "AB",
+          40,
           50,
           66,
-          "N/A",
-          "N/A",
+          50,
+          56,
           50
         ],
-        "final": "N/A",
-        "average": 60.13,
+        "final": 9,
+        "average": 53,
         "attendance": 0
       },
       {
-        "name": "Miss.S Shanthuja",
-        "fullName": "Miss.Sureshkumar Shanthuja",
-        "nic": "200654803390",
-        "registrationNumber": "TRI02/DIP/IT/2026/P/79",
-        "marks": [
-          68,
-          84,
-          61,
-          65,
-          88,
-          80,
-          70,
-          "AB",
-          "AB",
-          40,
-          64,
-          "AB"
-        ],
-        "final": "N/A",
-        "average": 45.83,
-        "attendance": 76.74
-      },
-      {
-        "name": "Miss.N Dalshika",
-        "fullName": "Miss.Nixon Dalsika",
-        "nic": "200569502174",
-        "registrationNumber": "TRI02/DIP/IT/2025/P/20",
-        "marks": [
-          63,
-          66,
-          46,
-          70,
-          11,
-          70,
-          50,
-          "AB",
-          "AB",
-          40,
-          "AB",
-          80
-        ],
-        "final": "N/A",
-        "average": 37.17,
-        "attendance": 69.57
-      },
-      {
-        "name": "T Dilakshana",
+        "name": "Miss.T Dilakshana",
         "fullName": "",
         "nic": "",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           42,
           42,
@@ -5307,7 +5261,7 @@ window.RESULTS_DATA = {
         "attendance": 0
       },
       {
-        "name": "N Thivakar",
+        "name": "Mr.N Thivakar",
         "fullName": "",
         "nic": "",
         "registrationNumber": "TRI02/DIP/IT/2026/P/93",
@@ -5330,10 +5284,10 @@ window.RESULTS_DATA = {
         "attendance": 0
       },
       {
-        "name": "I J Marshal",
+        "name": "Mr.I J Marshal",
         "fullName": "",
         "nic": "",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           55,
           90,
@@ -5353,10 +5307,10 @@ window.RESULTS_DATA = {
         "attendance": 0
       },
       {
-        "name": "A Diron",
+        "name": "Mr.A Diron",
         "fullName": "",
         "nic": "",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           72,
           "N/A",
@@ -5376,10 +5330,10 @@ window.RESULTS_DATA = {
         "attendance": 0
       },
       {
-        "name": "K Kajeepan",
+        "name": "Mr.K Kajeepan",
         "fullName": "",
         "nic": "",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           97,
           "N/A",
@@ -5399,10 +5353,10 @@ window.RESULTS_DATA = {
         "attendance": 0
       },
       {
-        "name": "Abithan",
+        "name": "Mr.Abithan",
         "fullName": "",
         "nic": "",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           77,
           "N/A",
@@ -5422,10 +5376,10 @@ window.RESULTS_DATA = {
         "attendance": 0
       },
       {
-        "name": "S Pavijah",
+        "name": "Miss.S Pavijah",
         "fullName": "",
         "nic": "",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           71,
           "N/A",
@@ -5445,10 +5399,10 @@ window.RESULTS_DATA = {
         "attendance": 0
       },
       {
-        "name": "Thurkayini",
+        "name": "Miss.Thurkayini",
         "fullName": "",
         "nic": "",
-        "registrationNumber": "-",
+        "registrationNumber": "",
         "marks": [
           "N/A",
           "N/A",
