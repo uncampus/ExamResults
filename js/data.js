@@ -4940,8 +4940,8 @@ window.RESULTS_DATA = {
       },
       {
         "name": "Mr.Haneef",
-        "fullName": "",
-        "nic": "",
+        "fullName": "Mr.Kasimuhamathu Haneef",
+        "nic": "200604400013",
         "registrationNumber": "",
         "marks": [
           73,
