@@ -6387,7 +6387,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260886",
         "marks": [
           39,
-          "N/A",
+          24,
           46,
           "N/A",
           "N/A",
@@ -6400,7 +6400,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 42.5,
+        "average": 36.33,
         "attendance": "N/A"
       },
       {
@@ -6410,7 +6410,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260888",
         "marks": [
           62,
-          "N/A",
+          55,
           73,
           "N/A",
           "N/A",
@@ -6423,7 +6423,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 67.5,
+        "average": 63.33,
         "attendance": "N/A"
       },
       {
@@ -6433,7 +6433,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260955",
         "marks": [
           56,
-          "N/A",
+          58,
           71,
           "N/A",
           "N/A",
@@ -6446,7 +6446,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 63.5,
+        "average": 61.67,
         "attendance": "N/A"
       },
       {
@@ -6456,7 +6456,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260896",
         "marks": [
           84,
-          "N/A",
+          82,
           80,
           "N/A",
           "N/A",
@@ -6479,7 +6479,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260893",
         "marks": [
           63,
-          "N/A",
+          63,
           73,
           "N/A",
           "N/A",
@@ -6492,7 +6492,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 68,
+        "average": 66.33,
         "attendance": "N/A"
       },
       {
@@ -6502,7 +6502,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260916",
         "marks": [
           88,
-          "N/A",
+          79,
           77,
           "N/A",
           "N/A",
@@ -6515,7 +6515,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 82.5,
+        "average": 81.33,
         "attendance": "N/A"
       },
       {
@@ -6525,7 +6525,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260923",
         "marks": [
           50,
-          "N/A",
+          58,
           "AB",
           "N/A",
           "N/A",
@@ -6538,7 +6538,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 25,
+        "average": 36,
         "attendance": "N/A"
       },
       {
@@ -6548,7 +6548,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260953",
         "marks": [
           93,
-          "N/A",
+          79,
           79,
           "N/A",
           "N/A",
@@ -6561,7 +6561,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 86,
+        "average": 83.67,
         "attendance": "N/A"
       },
       {
@@ -6571,7 +6571,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260926",
         "marks": [
           87,
-          "N/A",
+          84,
           79,
           "N/A",
           "N/A",
@@ -6584,7 +6584,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 83,
+        "average": 83.33,
         "attendance": "N/A"
       },
       {
@@ -6594,7 +6594,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260931",
         "marks": [
           51,
-          "N/A",
+          35,
           53,
           "N/A",
           "N/A",
@@ -6607,7 +6607,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 52,
+        "average": 46.33,
         "attendance": "N/A"
       },
       {
@@ -6617,7 +6617,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260934",
         "marks": [
           82,
-          "N/A",
+          "AB",
           70,
           "N/A",
           "N/A",
@@ -6630,7 +6630,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 76,
+        "average": 50.67,
         "attendance": "N/A"
       },
       {
@@ -6640,7 +6640,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260936",
         "marks": [
           94,
-          "N/A",
+          96,
           88,
           "N/A",
           "N/A",
@@ -6653,7 +6653,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 91,
+        "average": 92.67,
         "attendance": "N/A"
       },
       {
@@ -6663,7 +6663,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260938",
         "marks": [
           57,
-          "N/A",
+          "AB",
           59,
           "N/A",
           "N/A",
@@ -6676,7 +6676,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 58,
+        "average": 38.67,
         "attendance": "N/A"
       },
       {
@@ -6686,7 +6686,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260943",
         "marks": [
           "AB",
-          "N/A",
+          24,
           19,
           "N/A",
           "N/A",
@@ -6699,7 +6699,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 9.5,
+        "average": 14.33,
         "attendance": "N/A"
       },
       {
@@ -6709,7 +6709,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260981",
         "marks": [
           "AB",
-          "N/A",
+          "AB",
           "AB",
           "N/A",
           "N/A",
@@ -6732,7 +6732,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU2026098",
         "marks": [
           33,
-          "N/A",
+          41,
           "AB",
           "N/A",
           "N/A",
@@ -6745,7 +6745,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 16.5,
+        "average": 24.67,
         "attendance": "N/A"
       },
       {
@@ -6755,7 +6755,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260994",
         "marks": [
           "AB",
-          "N/A",
+          65,
           63,
           "N/A",
           "N/A",
@@ -6768,7 +6768,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 31.5,
+        "average": 42.67,
         "attendance": "N/A"
       },
       {
@@ -6778,7 +6778,7 @@ window.RESULTS_DATA = {
         "registrationNumber": "STU20260948",
         "marks": [
           67,
-          "N/A",
+          64,
           69,
           "N/A",
           "N/A",
@@ -6791,7 +6791,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": 68,
+        "average": 66.67,
         "attendance": "N/A"
       }
     ]
@@ -6859,7 +6859,7 @@ window.RESULTS_DATA = {
         "nic": "200774001623",
         "registrationNumber": "STU20260995",
         "marks": [
-          "N/A",
+          45,
           "N/A",
           29,
           "N/A",
@@ -6873,7 +6873,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 37,
         "attendance": "N/A"
       },
       {
@@ -6882,7 +6882,7 @@ window.RESULTS_DATA = {
         "nic": "200777902347",
         "registrationNumber": "STU20260866",
         "marks": [
-          "N/A",
+          23,
           "N/A",
           40,
           "N/A",
@@ -6896,7 +6896,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 31.5,
         "attendance": "N/A"
       },
       {
@@ -6905,7 +6905,7 @@ window.RESULTS_DATA = {
         "nic": "200628100632",
         "registrationNumber": "STU20261004",
         "marks": [
-          "N/A",
+          39,
           "N/A",
           37,
           "N/A",
@@ -6919,7 +6919,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 38,
         "attendance": "N/A"
       },
       {
@@ -6928,7 +6928,7 @@ window.RESULTS_DATA = {
         "nic": "200657903437",
         "registrationNumber": "STU20261028",
         "marks": [
-          "N/A",
+          73,
           "N/A",
           72,
           "N/A",
@@ -6942,7 +6942,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 72.5,
         "attendance": "N/A"
       },
       {
@@ -6951,7 +6951,7 @@ window.RESULTS_DATA = {
         "nic": "200783604420",
         "registrationNumber": "STU20260996",
         "marks": [
-          "N/A",
+          81,
           "N/A",
           76,
           "N/A",
@@ -6965,7 +6965,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 78.5,
         "attendance": "N/A"
       },
       {
@@ -6974,7 +6974,7 @@ window.RESULTS_DATA = {
         "nic": "200717602543",
         "registrationNumber": "STU20260991",
         "marks": [
-          "N/A",
+          80,
           "N/A",
           81,
           "N/A",
@@ -6988,7 +6988,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 80.5,
         "attendance": "N/A"
       },
       {
@@ -6997,7 +6997,7 @@ window.RESULTS_DATA = {
         "nic": "200779101010",
         "registrationNumber": "STU20260962",
         "marks": [
-          "N/A",
+          74,
           "N/A",
           54,
           "N/A",
@@ -7011,7 +7011,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 64,
         "attendance": "N/A"
       },
       {
@@ -7020,7 +7020,7 @@ window.RESULTS_DATA = {
         "nic": "200728901347",
         "registrationNumber": "STU20261008",
         "marks": [
-          "N/A",
+          85,
           "N/A",
           71,
           "N/A",
@@ -7034,7 +7034,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 78,
         "attendance": "N/A"
       },
       {
@@ -7043,7 +7043,7 @@ window.RESULTS_DATA = {
         "nic": "200573602885",
         "registrationNumber": "STU20261013",
         "marks": [
-          "N/A",
+          "AB",
           "N/A",
           18,
           "N/A",
@@ -7057,7 +7057,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 9,
         "attendance": "N/A"
       },
       {
@@ -7066,7 +7066,7 @@ window.RESULTS_DATA = {
         "nic": "200400800592",
         "registrationNumber": "STU20261168",
         "marks": [
-          "N/A",
+          "AB",
           "N/A",
           32,
           "N/A",
@@ -7080,7 +7080,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 16,
         "attendance": "N/A"
       },
       {
@@ -7089,7 +7089,7 @@ window.RESULTS_DATA = {
         "nic": "200775901562",
         "registrationNumber": "STU20261026",
         "marks": [
-          "N/A",
+          41,
           "N/A",
           37,
           "N/A",
@@ -7103,7 +7103,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 39,
         "attendance": "N/A"
       },
       {
@@ -7112,7 +7112,7 @@ window.RESULTS_DATA = {
         "nic": "200767101696",
         "registrationNumber": "STU20261018",
         "marks": [
-          "N/A",
+          61,
           "N/A",
           72,
           "N/A",
@@ -7126,7 +7126,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 66.5,
         "attendance": "N/A"
       },
       {
@@ -7135,7 +7135,7 @@ window.RESULTS_DATA = {
         "nic": "200769204282",
         "registrationNumber": "STU20260891",
         "marks": [
-          "N/A",
+          78,
           "N/A",
           73,
           "N/A",
@@ -7149,7 +7149,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 75.5,
         "attendance": "N/A"
       },
       {
@@ -7158,7 +7158,7 @@ window.RESULTS_DATA = {
         "nic": "200758601872",
         "registrationNumber": "STU20261030",
         "marks": [
-          "N/A",
+          47,
           "N/A",
           43,
           "N/A",
@@ -7172,7 +7172,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 45,
         "attendance": "N/A"
       },
       {
@@ -7181,7 +7181,7 @@ window.RESULTS_DATA = {
         "nic": "200780301951",
         "registrationNumber": "STU20261027",
         "marks": [
-          "N/A",
+          "AB",
           "N/A",
           15,
           "N/A",
@@ -7195,7 +7195,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 7.5,
         "attendance": "N/A"
       },
       {
@@ -7204,7 +7204,7 @@ window.RESULTS_DATA = {
         "nic": "200732901971",
         "registrationNumber": "STU20260961",
         "marks": [
-          "N/A",
+          "AB",
           "N/A",
           29,
           "N/A",
@@ -7218,7 +7218,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 14.5,
         "attendance": "N/A"
       },
       {
@@ -7227,7 +7227,7 @@ window.RESULTS_DATA = {
         "nic": "200760601241",
         "registrationNumber": "STU20260984",
         "marks": [
-          "N/A",
+          "AB",
           "N/A",
           76,
           "N/A",
@@ -7241,7 +7241,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 38,
         "attendance": "N/A"
       },
       {
@@ -7250,7 +7250,7 @@ window.RESULTS_DATA = {
         "nic": "200705503070",
         "registrationNumber": "STU20260989",
         "marks": [
-          "N/A",
+          88,
           "N/A",
           87,
           "N/A",
@@ -7264,7 +7264,7 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 87.5,
         "attendance": "N/A"
       },
       {
@@ -7273,7 +7273,7 @@ window.RESULTS_DATA = {
         "nic": "200761004625",
         "registrationNumber": "STU20261005",
         "marks": [
-          "N/A",
+          "AB",
           "N/A",
           "AB",
           "N/A",
@@ -7287,7 +7287,30 @@ window.RESULTS_DATA = {
           "N/A"
         ],
         "final": "N/A",
-        "average": "N/A",
+        "average": 0,
+        "attendance": "N/A"
+      },
+      {
+        "name": "N Kapisalini",
+        "fullName": "Navanesan Kapisalini",
+        "nic": "200776801812",
+        "registrationNumber": "STU20261010",
+        "marks": [
+          69,
+          "N/A",
+          "AB",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "final": "N/A",
+        "average": 34.5,
         "attendance": "N/A"
       }
     ]
