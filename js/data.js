@@ -10849,7 +10849,7 @@ window.RESULTS_DATA = {
         "name": "Rathishan",
         "fullName": "",
         "nic": "",
-        "registrationNumber": "UNC-DENGB12-034",
+        "registrationNumber": "",
         "marks": [
           "AB",
           50,
@@ -10870,7 +10870,7 @@ window.RESULTS_DATA = {
         "name": "M.Hamshika",
         "fullName": "",
         "nic": "",
-        "registrationNumber": "UNC-DENGB12-035",
+        "registrationNumber": "",
         "marks": [
           "AB",
           78,
