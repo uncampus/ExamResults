@@ -10847,9 +10847,9 @@ window.RESULTS_DATA = {
       },
       {
         "name": "Rathishan",
-        "fullName": "",
-        "nic": "",
-        "registrationNumber": "",
+        "fullName": "Jeyaraja Rathishan",
+        "nic": "200822004682",
+        "registrationNumber": "STU20261192",
         "marks": [
           "AB",
           50,
@@ -10868,9 +10868,9 @@ window.RESULTS_DATA = {
       },
       {
         "name": "M.Hamshika",
-        "fullName": "",
-        "nic": "",
-        "registrationNumber": "",
+        "fullName": "Mohan Hamshika",
+        "nic": "200772400867",
+        "registrationNumber": "STU20261017",
         "marks": [
           "AB",
           78,
