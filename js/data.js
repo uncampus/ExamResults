@@ -10100,9 +10100,9 @@ window.RESULTS_DATA = {
   },
 
   //DIE B12
-  "DENG-B12": {
+  "DIE-B12": {
     "course": "Diploma in English",
-    "batch": "DENG - B12",
+    "batch": "DIE - B12",
     "resultDate": "2027",
     "hasFinalExam": false,
     "modules": [
