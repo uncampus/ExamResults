@@ -10097,5 +10097,796 @@ window.RESULTS_DATA = {
         "attendance": 80
       }
     ]
+  },
+
+  //DIE B12
+  "DENG-B12": {
+    "course": "Diploma in English",
+    "batch": "DENG - B12",
+    "resultDate": "2027",
+    "hasFinalExam": false,
+    "modules": [
+      {
+        "code": "M01",
+        "name": "Parts of Speech"
+      },
+      {
+        "code": "M02",
+        "name": "Tenses"
+      },
+      {
+        "code": "M03",
+        "name": "Classified Vocabulary"
+      },
+      {
+        "code": "M04",
+        "name": "Practical Classroom Spoken English Activities"
+      },
+      {
+        "code": "M05",
+        "name": "Presentation Skills"
+      },
+      {
+        "code": "M06",
+        "name": "Active and Passive Voices"
+      },
+      {
+        "code": "M07",
+        "name": "Modal Verbs"
+      },
+      {
+        "code": "M08",
+        "name": "Telephone Conversation"
+      },
+      {
+        "code": "M09",
+        "name": "Reading and Comprehension"
+      },
+      {
+        "code": "M10",
+        "name": "Listening Activities"
+      },
+      {
+        "code": "M11",
+        "name": "Writing"
+      }
+    ],
+    "students": [
+      {
+        "name": "S. Pavijah",
+        "fullName": "Suyarajah Pavijah",
+        "nic": "201061804342",
+        "registrationNumber": "STU20260814",
+        "marks": [
+          60,
+          81,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 70.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "S Direshman",
+        "fullName": "Shelton Direshman",
+        "nic": "200909805030",
+        "registrationNumber": "STU20260821",
+        "marks": [
+          "AB",
+          25,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 12.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "S.Krithigeshan",
+        "fullName": "Sureshkanthan Krithigeshan",
+        "nic": "200710301387",
+        "registrationNumber": "STU20260812",
+        "marks": [
+          54,
+          42,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 48,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Prasanna",
+        "fullName": "Sivakumar Prasanna",
+        "nic": "200800700344",
+        "registrationNumber": "STU20260858",
+        "marks": [
+          43,
+          "AB",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 21.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Kirustika",
+        "fullName": "C. Kirusdika",
+        "nic": "200677700809",
+        "registrationNumber": "STU20260607",
+        "marks": [
+          44,
+          40,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 42,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Karnika",
+        "fullName": "S. Karnika",
+        "nic": "200784800365",
+        "registrationNumber": "STU20260571",
+        "marks": [
+          73,
+          28,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 50.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "M. Hobina",
+        "fullName": "Mathivathanan Hobin",
+        "nic": "200779402187",
+        "registrationNumber": "STU20260493",
+        "marks": [
+          "AB",
+          "AB",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 0,
+        "attendance": "N/A"
+      },
+      {
+        "name": "P.Shiyani",
+        "fullName": "Paththinathan Shiyani",
+        "nic": "200851300876",
+        "registrationNumber": "STU20260397",
+        "marks": [
+          68,
+          56,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 62,
+        "attendance": "N/A"
+      },
+      {
+        "name": "J.Sajanu",
+        "fullName": "Jayakaran Sajanu",
+        "nic": "200851202121",
+        "registrationNumber": "STU20260417",
+        "marks": [
+          44,
+          21,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 32.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "T.Rushanthini",
+        "fullName": "Thileepan Rushanthini",
+        "nic": "200756803400",
+        "registrationNumber": "STU20260837",
+        "marks": [
+          86,
+          90,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 88,
+        "attendance": "N/A"
+      },
+      {
+        "name": "S.Vithushalini",
+        "fullName": "Singarasa Vithushalini",
+        "nic": "200761103802",
+        "registrationNumber": "STU20260836",
+        "marks": [
+          56,
+          67,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 61.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "U.Nirojini",
+        "fullName": "Ulakanathan Nirojini",
+        "nic": "200765000237",
+        "registrationNumber": "STU20260420",
+        "marks": [
+          37,
+          "AB",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 18.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "S.Sathushkan",
+        "fullName": "Sasitharan Sathushkan",
+        "nic": "200713200885",
+        "registrationNumber": "STU20260419",
+        "marks": [
+          69,
+          76,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 72.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "N.Dalukshika",
+        "fullName": "Nagatheepan Dalukshika",
+        "nic": "200786402128",
+        "registrationNumber": "STU20260689",
+        "marks": [
+          82,
+          94,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 88,
+        "attendance": "N/A"
+      },
+      {
+        "name": "C.Keshayini",
+        "fullName": "Chandrasekaran Keshayini",
+        "nic": "200786000220",
+        "registrationNumber": "STU20260495",
+        "marks": [
+          "AB",
+          "AB",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 0,
+        "attendance": "N/A"
+      },
+      {
+        "name": "J.Pabisha",
+        "fullName": "Jeyakumar Pabisha",
+        "nic": "200757202570",
+        "registrationNumber": "STU20260494",
+        "marks": [
+          64,
+          82,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 73,
+        "attendance": "N/A"
+      },
+      {
+        "name": "K.Varunika",
+        "fullName": "Karunakaran Varunika",
+        "nic": "200780300203",
+        "registrationNumber": "STU20260422",
+        "marks": [
+          85,
+          91,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 88,
+        "attendance": "N/A"
+      },
+      {
+        "name": "K.Preetika",
+        "fullName": "Krishna Preetika",
+        "nic": "200772901356",
+        "registrationNumber": "STU20260849",
+        "marks": [
+          75,
+          "AB",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 37.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "K.Preetisha",
+        "fullName": "Krishna Preetisha",
+        "nic": "200772901364",
+        "registrationNumber": "STU20260848",
+        "marks": [
+          57,
+          "AB",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 28.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Jathurshan",
+        "fullName": "Suganthan Yathushan",
+        "nic": "200731800398",
+        "registrationNumber": "STU20260860",
+        "marks": [
+          "AB",
+          "AB",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 0,
+        "attendance": "N/A"
+      },
+      {
+        "name": "J.Dilukshiya",
+        "fullName": "J. Dilukshiya",
+        "nic": "200780900184",
+        "registrationNumber": "STU20260843",
+        "marks": [
+          77,
+          86,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 81.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Thanushkanth",
+        "fullName": "Gowrisan Thanushkanth",
+        "nic": "200734100350",
+        "registrationNumber": "STU20260807",
+        "marks": [
+          "AB",
+          "AB",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 0,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Rushaline",
+        "fullName": "Jeyaseelan Rushaline",
+        "nic": "200773201670",
+        "registrationNumber": "STU20260805",
+        "marks": [
+          88,
+          91,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 89.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Pavisangavi",
+        "fullName": "Koneshwaran Pavisankavi",
+        "nic": "200767402354",
+        "registrationNumber": "STU20260867",
+        "marks": [
+          84,
+          92,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 88,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Amuthavani",
+        "fullName": "Suthahar Amuthavani",
+        "nic": "200786001960",
+        "registrationNumber": "STU20260802",
+        "marks": [
+          92,
+          "AB",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 46,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Lekka",
+        "fullName": "Mohan Lekka",
+        "nic": "200780102434",
+        "registrationNumber": "STU20260853",
+        "marks": [
+          29,
+          66,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 47.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Sobini",
+        "fullName": "Thanapalaraja Shopini",
+        "nic": "200766000347",
+        "registrationNumber": "STU20260862",
+        "marks": [
+          61,
+          71,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 66,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Jenarthanan",
+        "fullName": "Mayuran Janarthanan",
+        "nic": "200718400870",
+        "registrationNumber": "STU20260859",
+        "marks": [
+          "AB",
+          "AB",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 0,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Kaveesha",
+        "fullName": "Kaveesha",
+        "nic": "200772202109",
+        "registrationNumber": "STU20260690",
+        "marks": [
+          "AB",
+          95,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 47.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Ishwini",
+        "fullName": "Kobalakrishnan Iswiny",
+        "nic": "200757400458",
+        "registrationNumber": "STU20260845",
+        "marks": [
+          68,
+          78,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 73,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Sangeerthana",
+        "fullName": "Vasanthan Sangeerththana",
+        "nic": "200785800580",
+        "registrationNumber": "STU20260910",
+        "marks": [
+          89,
+          95,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 92,
+        "attendance": "N/A"
+      },
+      {
+        "name": "B.Kaveesha",
+        "fullName": "Barathithasan Kaveesha",
+        "nic": "200772202109",
+        "registrationNumber": "STU20260690",
+        "marks": [
+          92,
+          95,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 93.5,
+        "attendance": "N/A"
+      },
+      {
+        "name": "R.Dilakshana",
+        "fullName": "Ravichchandrean Dilakshana",
+        "nic": "200775301675",
+        "registrationNumber": "STU20260691",
+        "marks": [
+          73,
+          85,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 79,
+        "attendance": "N/A"
+      },
+      {
+        "name": "Rathishan",
+        "fullName": "",
+        "nic": "",
+        "registrationNumber": "UNC-DENGB12-034",
+        "marks": [
+          "AB",
+          50,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 25,
+        "attendance": "N/A"
+      },
+      {
+        "name": "M.Hamshika",
+        "fullName": "",
+        "nic": "",
+        "registrationNumber": "UNC-DENGB12-035",
+        "marks": [
+          "AB",
+          78,
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A",
+          "N/A"
+        ],
+        "average": 39,
+        "attendance": "N/A"
+      }
+    ]
   }
 };
